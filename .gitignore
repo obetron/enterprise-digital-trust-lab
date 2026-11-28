@@ -1,0 +1,48 @@
+cat > .gitignore <<'EOF'
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build artifacts
+target/
+build/
+.gradle/
+out/
+
+# Python
+__pycache__/
+.venv/
+
+# Secrets and cryptographic material
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.p8
+*.keystore
+*.kdbx
+secrets/
+private/
+tokens/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Runtime data
+data/
+volumes/
+backups/
+*.log
+*.dump
+*.tmp
+EOF
