@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Enterprise Digital Trust Lab
 
 A hands-on engineering laboratory focused on enterprise
@@ -13,9 +12,9 @@ modules, and digital trust technologies.
 - Digital Signature Interoperability
 - Remote Signing
 - Cryptographic Key Management
-- Payment Cryptography
 - Post-Quantum Cryptography
 - Cryptographic Agility
+- Payment Cryptography
 
 ## Project Status
 
@@ -26,4 +25,3 @@ Under active development.
 This repository contains experimental implementations
 and reference architectures for educational purposes.
 It is not intended for production use.
-EOF
